@@ -1,16 +1,28 @@
-## Hi there 👋
+# 🌸 Hi, I'm Amira
 
-<!--
-**amirahdn2-beep/amirahdn2-beep** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Fullstack Developer | Girl Who Codes 💖  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🌷 About Me  
+🌸 Currently learning React  
+💼 Working on modern web projects  
+💬 Feel free to ask me about HTML, CSS, JavaScript, PHP, Java & WordPress  
+✨ Passionate about clean UI, soft colors & elegant design
+
+---
+
+### 🛠 Tech Stack
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,php,laravel,java,github,vscode,eclipse" />
+</p>
+
+
+## 🌐 Socials  
+[![GitHub](https://img.shields.io/badge/GitHub-Amira-black?style=for-the-badge&logo=github)](https://github.com/amirahdn2-beep)
+
+
+---
+
+
+✨ *Made with love & code* 💕
