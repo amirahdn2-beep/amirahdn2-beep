@@ -4,10 +4,9 @@
 
 ---
 
-## 🌷 About Me  
-🌸 Currently learning React  
+## 🌷 About Me    
 💼 Working on modern web projects  
-💬 Feel free to ask me about HTML, CSS, JavaScript, PHP, Java & WordPress  
+💬 Feel free to ask me about HTML, CSS, REACT, JavaScript, PHP, Java & WordPress  
 ✨ Passionate about clean UI, soft colors & elegant design
 
 ---
